@@ -1,0 +1,6 @@
+{
+  "database-url": "postgresql://postgres:postgres@localhost:5432/personalized_news",
+  "migrations-dir": "migrations",
+  "migrations-table": "pgmigrations",
+  "migration-file-language": "sql"
+}

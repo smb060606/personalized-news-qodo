@@ -1,0 +1,30 @@
+{
+  "name": "personalized-news",
+  "version": "0.1.0",
+  "description": "A personalized news aggregation platform",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "cd backend && npm run build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f"
+  },
+  "keywords": [
+    "news",
+    "aggregation",
+    "personalization",
+    "react",
+    "express",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT"
+}

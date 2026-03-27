@@ -25,10 +25,16 @@ Thumbs.db
 
 # Testing
 coverage/
+.nyc_output/
+
+# Temporary files
+*.tmp
+*.temp
 
 # Database
 *.db
 *.sqlite
 
-# Misc
-.cache/
+# Docker volumes
+postgres_data/
+redis_data/
